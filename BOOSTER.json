@@ -6,11 +6,7 @@
       "secret": "a94897423f29c4d2642e0927cee4e4edc1b8cf1cb7d01b47a64cb0f59c22cdbc",
       "version": "1.0",
       "enabled": true
-    }
-  ]
-},
-{
-  "apps": [
+    },
     {
       "name": "Ghost Booster",
       "ownerid": "spjyTYsVl9",
