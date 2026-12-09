@@ -3,19 +3,18 @@
     {
       "name": "BOOSTER",
       "ownerid": "2hHNM3m44i",
-      "secret": "a94897423f29c4d2642e0927cee4e4edc1b8cf1cb7d01b47a64cb0f59c22cdbc",
+      "secret": "a94897423f29c4d2642e0927cee4edc1b8cf1cb7d01b47a64cb0f59c22cdbc",
       "version": "1.0",
       "enabled": true
     },
     {
       "name": "Ghost Booster",
-      "ownerid": "spjyTYsVl9",
+      "ownerid": "spjyTYsV19",
       "secret": "466cd8ff5ecc8e39e6a0bd3d6b04c10545d3af01cf2215ade0f3cb02b1b745d4",
       "version": "1.0",
       "enabled": true
-    }
-},
-{
+    },
+    {
       "name": "H2K CORPORATION",
       "ownerid": "tuui0reybK",
       "secret": "afa44e0c8a6f32badc8859da0814d6d7c4b9000c445122c4ca8037c6a75a1d4c",
